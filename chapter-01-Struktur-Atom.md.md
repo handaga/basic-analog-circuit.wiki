@@ -14,9 +14,14 @@ Elektron yang terletak pada shel terluar, dimana gaya tarik inti relatif kecil, 
 
 ## Satuan muatan listrik 
 
-Satuan muatan adalan Coulomb ( C ). Simbol muatan listrik adalah Q. Muatan listrik dari sebuah elektron adalah 1.6x10E-19 C, sehingga muatan 1 C terdiri dari elektron sebanyak 1/(1.6x10E-19) = 6.25x10E18.  
+Satuan muatan adalan Coulomb ( C ). Simbol muatan listrik adalah Q. Muatan listrik dari sebuah elektron adalah 1.6x10^-19 C, sehingga muatan 1 C terdiri dari elektron sebanyak 1/(1.6x10^-19) = 6.25x10^18.  
 
 > Q = 1 Coulumb = elektron sebanyak   6.25x10^18
 
 > Semakin banyak elektron bebas yang berasal dari shel valence sifat konduktor semakin bagus.
 
+## Arus Listrik 
+
+Arus listrik adalah aliran muatan listrik yang disebabkan oleh gerakan elektron bebas. Arus listrik diukur berdasarkan jumlah elektron bebas yang bergerak melewati titik tertentu dalam rangkaian setiap detik. Selanjutnya besarnya aliran muatan per detik mendefinisikan besarnya arus listrik. Ketika terdapat muatan yang berasal dari 6.25x0^18 elektron bergerak melewati sebuah titik selama satu detik, maka pada titik tersebut akan terdapat arus listrik sebesar **1 Ampere** ( 1A ) atau dapat dikatakan sebagai gerakan 1 coulomb muatan per detik pada sebuah titik dalam rangkaian listrik.
+
+Satuan sistem internasional (SI) adalah **Ampere** dengan simbol **A**.
