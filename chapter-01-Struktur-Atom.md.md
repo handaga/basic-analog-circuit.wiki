@@ -12,3 +12,6 @@ Elektron-elektron yang terletak dalam orbit yang terdekat dengan inti memiliki g
 
 Elektron yang terletak pada shel terluar, dimana gaya tarik inti relatif kecil, sehingga dengan sedikti masukan energy akan mudah lepas dari shel dan bergerak bebas, diantara orbit dari atom yang lain, elektron seperti ini disebut dengan **elektron bebas**. Sebuah atom yang kehilangan sebuah elektron akan berubah muatan listriknya, atom yang semula neutral menjadi bermuatan positip.
 
+## Satuan muatan listrik 
+
+Satuan muatan adalan Coulomb ( C ). Simbol muatan listrik adalah Q. Muatan listrik dari sebuah elektron adalah 1.6x10E-19 C, sehingga muatan 1 C terdiri dari elektron sebanyak 1/(1.6x10E-19) = 6.25x10E18.  
