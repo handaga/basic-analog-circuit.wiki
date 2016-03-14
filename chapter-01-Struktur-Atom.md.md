@@ -15,3 +15,8 @@ Elektron yang terletak pada shel terluar, dimana gaya tarik inti relatif kecil, 
 ## Satuan muatan listrik 
 
 Satuan muatan adalan Coulomb ( C ). Simbol muatan listrik adalah Q. Muatan listrik dari sebuah elektron adalah 1.6x10E-19 C, sehingga muatan 1 C terdiri dari elektron sebanyak 1/(1.6x10E-19) = 6.25x10E18.  
+
+> Q = 1 Coulumb = elektron sebanyak   6.25x10^18
+
+> Semakin banyak elektron bebas yang berasal dari shel valence sifat konduktor semakin bagus.
+
